@@ -1,0 +1,21 @@
+h1{
+    color:black;
+}
+p{
+    color:deeppink;
+}
+body{
+    /*background-color: red;*/
+   /*height: 100vh;*/
+    background-image: url(../HTML/images/main.png);
+    background-repeat:no-repeat;
+    /*repeat-y/repeat/no-repeat/repeat-x*/
+    background-position: center;
+   /*top left(default)/top right/bottom right/bottom left//right/left/top/bottom/center*/
+    background-size: cover;
+   /*auto(default)/contain/cover*/
+   background-attachment: fixed;
+   /*scroll(default): both content and background image is scrolling/
+   fixed: background image is fixed and only contents is scrolling*/
+
+}

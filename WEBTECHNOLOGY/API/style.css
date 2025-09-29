@@ -1,0 +1,14 @@
+.card{
+    border: solid 1px black;
+    width: 120px;
+   
+   
+}
+.card img{
+    height: 100px;
+    width: 100px;
+  margin: auto;
+    display: grid;
+
+}
+

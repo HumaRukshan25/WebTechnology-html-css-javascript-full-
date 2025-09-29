@@ -1,0 +1,40 @@
+.text{
+    text-align: justify;
+    /*left(default)/right/center/justify*/
+    text-decoration: underline;
+    /*underline/none*/
+    text-transform: capitalize;
+    /* it is used to convert upppercase or lowercase letter: 
+    lowercase/uppercase/capitalize*/
+    text-indent: 50px;
+    /* it is used to give paragraph/tab space*/
+}
+a{
+    text-decoration: none;
+}
+h1{
+    text-align:center;
+    text-decoration: underline red;
+    /* we can use  text-decoration-color:red;*/
+    text-shadow: 10px 10px 2px  lightslategray;
+    /*text-shadow: x-axis y-axis blur color;*/
+}
+.font{
+    font-size:15px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: sans-serif;
+
+    
+}
+.demo{
+    border:solid 2px black;
+    height:400px;
+    width:50%;
+
+    font-size:20px;
+    overflow:auto;/*hidden/scroll/auto*/
+    text-shadow: 10px 10px 5px grey;
+    box-shadow: 10px 10px 5px grey;
+    margin:auto;
+}

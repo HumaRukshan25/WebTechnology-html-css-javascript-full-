@@ -1,0 +1,113 @@
+.square{
+    border-style: solid;
+    border-width: 2px;
+    border-color:blue;
+
+    height: 100px;
+    width: 100px;
+    background-color: deeppink;
+}
+.rectangle{
+    border-style: solid;
+    border-width: 2px;
+    border-color:blue;
+
+    height:100px;
+    width: 200px;
+    background-color:orange;
+}
+.circle{
+    border-style: solid;
+    border-width: 2px;
+    border-color:blue;
+
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    background-color:green;
+}
+.oval{
+    border-style: solid;
+    border-width: 2px;
+    border-color:blue;
+
+    height:100px;
+    width:200px;
+    border-radius: 50%;
+    background-color: wheat;
+}
+/*.triangle{
+   width: 0;
+    height: 0;
+    border-style: solid;
+    border-width:0 50px 100px 50px;
+    border-color: transparent transparent maroon transparent;
+    background-color:white;  
+}*/
+.triangle{
+    border:solid 2px;
+    height: 0;
+    width: 0;
+    border-top: solid 100px white;
+    border-right: solid 100px white;
+    border-bottom: solid 100px blue;
+    border-left:solid 100px white;
+}
+.leaf{
+    border-style: solid;
+    border-width: 2px;
+    border-color:blue;
+    background-color: aquamarine;
+    height:100px;
+    width:100px;
+    border-bottom-right-radius:100%;
+    border-top-left-radius:100%;
+    
+}
+.demo{
+    border:solid 2px black;
+    height:150px;
+    width:150px;
+     background-color:blueviolet;
+    border-radius:50% 20% ;
+    /* border-radius:;
+    1 value : all sides
+    2 value : (TL BR),(TR BL)
+    3 value : TL (TR BL) BR
+    4 value : TL TR BR BL */
+}
+
+    .heart {
+        position: relative;
+        width: 104px;
+        height: 104px;
+        background-color:maroon;
+        transform: rotate(45deg);
+        margin: 50px;
+    }
+
+    .heart::before,
+    .heart::after {
+        content: "";
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-color:maroon;
+    }
+
+    .heart::before {
+        top: -50px;
+        left: 0;
+        border: 2px solid maroon;
+    }
+
+    .heart::after {
+        top: 0;
+        left: -50px;
+        border: 2px solid maroon;
+    
+}
+.text{
+    font-size: 200px;
+}

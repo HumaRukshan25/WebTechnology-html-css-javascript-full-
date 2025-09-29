@@ -1,0 +1,67 @@
+.container{
+   height: 150px;
+   width: 150px;
+   border: solid 1px black;
+   align-items: center;
+   background-color: lightskyblue;
+  
+}
+form{
+    place-items: center;
+    display: grid;
+    margin-top: 20px;
+}
+.leaf{
+  border:solid 1px white;
+    background-color: white;
+    height:148px;
+    width:148px;
+    border-bottom-right-radius:100%;
+    border-top-left-radius:100%;
+    animation: leafToCircle 10s infinite alternate;
+    
+}
+
+@keyframes leafToCircle {
+    0% {
+        border-bottom-right-radius: 100%;
+        border-top-left-radius: 100%;
+        border-top-right-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+    50% {
+        border-radius: 50%;
+    }
+    75% {
+        border-bottom-right-radius: 0;
+        border-top-left-radius: 0;
+        border-top-right-radius: 100%;
+        border-bottom-left-radius:100%;
+       
+    }
+    100% {
+        /* border-radius: 0; */
+        border-bottom-right-radius: 100%;
+        border-top-left-radius: 100%;
+       
+    }
+}
+button{
+    color: lightskyblue;
+   
+   
+}
+input{
+    border: none;
+    border-bottom: 1px solid lightskyblue; /* Change color as needed */
+    width: 70px;
+    outline: none;
+    
+}
+input[type=date]{
+    color: lightskyblue;
+
+}
+input::placeholder{
+     color: lightskyblue;
+}

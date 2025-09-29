@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Demo on Forms</h1>
+    <form method="post" action="./Media.html">
+        <fieldset>
+        <legend align="center">Login Details</legend>
+        <label> Name:</label>
+        <input type="text" name="fnm" placeholder="enter first name" required>
+        <input type="text" name="lnm" placeholder="enter Last name"><br>
+        <label>Email:</label>
+        <input type="email" name="mail" placeholder="enter email"><br>
+        <label>Password:</label>
+        <input type="password" name="pswd" placeholder="enter password"><br>
+        </fieldset><br>
+
+        
+        <label>Age:</label>
+        <input type="number" name="age" placeholder="enter age" min="0" max="100"> <br>
+        <label>Date Of Birth:</label>
+        <input type="date" name="dob"><br>
+        <label >Time:</label>
+        <input type="time" name="time"><br>
+        <label >Date & Time:</label>
+        <input type="datetime-local" name="datetime"><br>
+        <label>Phone Number:</label>
+        <input type="tel" name="phno" pattern="[6-9]{1}[0-9]{9}"><br>
+        <label>Upload the file:</label>
+        <input type="file" name="file"><br>
+        <label>Range:</label>
+        <input type="range" name="range" min="20" max="80"><br>
+        <label>Color:</label>
+        <input type="color" name="clr"><br>
+
+        <label>Gender:</label>
+        <label for="m">Male</label>
+        <input type="radio" name="gender" value="male" id="m" checked>
+        <label for="f">Female</label>
+        <input type="radio" name="gender" value="female" id="f">
+        <label for="o">Others</label>
+        <input type="radio" name="gender" value="others" id="o" disabled><br>
+
+        <label>Language :</label>
+        <label for="e">English</label>
+        <input type="checkbox" name="lang" value="eng" id="e" checked>
+        <label for="h">Hindi</label>
+        <input type="checkbox" name="lang" value="hin" id="h">
+        <label for="x">xyz</label>
+        <input type="checkbox" name="lang" value="xyz" id="x" disabled><br>
+
+        <textarea name="cmt" placeholder="comment box"  cols="50" rows="5"></textarea><br>
+        
+        <label>Place:</label>
+        <select name="plc" >
+         
+            <optgroup label="myplace">
+              
+                <option value="bang">Bangalore</option>
+            <option value="mys">Mysore</option>
+            </optgroup>
+            <option value="goa" disabled>goa</option>
+            <option value="hsn" selected>Hassan</option>
+            <option value="oot">Ooty</option>
+        </select> <br><br>
+        <input type="reset">
+        <input type="submit" value="LOGIN"><!-- we can use this instead of submit <button>
+            LOGIN</button>-->
+    </form>
+</body>
+</html>

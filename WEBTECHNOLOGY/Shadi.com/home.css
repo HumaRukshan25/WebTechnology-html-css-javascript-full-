@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background-image: url(./images/banner.jpg);
+  background-repeat: no-repeat;
+  height: 2000px;
+  width: 100%;
+  background-size: cover;
+  position: relative;
+}
+input {
+  height: 100px;
+  width: 300px;
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  background-color: rgb(91, 172, 181);
+}
+.buton {
+  position: absolute;
+  top: 150px;
+  left: 2200px;
+}
+
+.trade {
+  font-size: 50px;
+  color: white;
+  background-color: palevioletred;
+  margin-top: 40px;
+  margin-left: 1200px;
+  height: 130px;
+  width: 1000px;
+}
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-left: 150px;
+  margin-right: 150px;
+  font-size: 50px;
+  margin-top: 40px;
+}
+.browse {
+  font-size: 70px;
+  color: maroon;
+  text-align: center;
+  margin-top: 100px;
+}
+.profiles,
+.inter,
+.caste,
+.religion {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: 55px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.inter,
+.caste,
+.religion {
+  border: solid 2px rgb(238, 233, 233);
+  background-color: rgb(242, 237, 237);
+  color: rgba(18, 135, 203, 0.946);
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+.imgg {
+  width: 100%;
+  background-image: url(./images/prime-background-home.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  position: relative;
+}
+.imggg {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 70px;
+}
+.imggg1 {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+
+  padding-top: 70px;
+  padding-bottom: 70px;
+  text-align: center;
+}
+.dis {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-bottom: 200px;
+}
+.img1,
+.img2 {
+  border: solid 30px rgb(67, 67, 181);
+  border-radius: 2%;
+  width: 1200px;
+  height: 1550px;
+  font-size: 20px;
+  color: white;
+  box-shadow: inset;
+  padding-bottom: 30px;
+}
+button {
+  height: 100px;
+  width: 350px;
+  font-size: 50px;
+  color: white;
+  background-color: rgb(127, 242, 255);
+  margin: 30px 100px 30px;
+}
+
+.x {
+  padding-left: 40px;
+}
+.suggestion {
+  background: rgb(192, 189, 189);
+  color: #333;
+  font-family: "Open Sans", sans-serif;
+  font-size: 50px;
+  line-height: 1.62em;
+  display: flex;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  justify-content: space-evenly;
+}
+.class1,
+.class2,
+.class3 {
+  margin-left: 200px;
+  margin-right: 200px;
+  background-color: rgb(240, 232, 232);
+}
+.red {
+  font-size: 70px;
+  font-weight: bold;
+  color: maroon;
+  text-align: center;
+  padding-top: 100px;
+  background: white;
+  padding-bottom: 100px;
+}
+.single {
+  background: white;
+  display: flex;
+  padding-left: 150px;
+  padding-right: 150px;
+}
+.class11,
+.class12 {
+  font-size: 50px;
+  margin-left: 150px;
+  margin-right: 150px;
+}
+.class13 {
+  font-size: 50px;
+}
+.success {
+  background: rgb(226, 221, 221);
+  border: solid 5px rgb(231, 223, 223);
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  font-size: 50px;
+}
+.site {
+  background: white;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+.sitehead {
+  color: maroon;
+  font-size: 70px;
+  text-align: center;
+  padding-bottom: 50px;
+}
+.list {
+  background-color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+li {
+  list-style-type: none;
+  font-size: 25px;
+}
+.tabl {
+  background: white;
+  background-size: cover;
+  width: 100%;
+}
+.tabl {
+  font-size: 50px;
+}
+th {
+  color: maroon;
+  width: 3px;
+  text-decoration-line: underline;
+  text-indent: 3px;
+}
+.footer {
+  background-color: maroon;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 400px;
+  padding-left: 60px;
+  padding-right: 150px;
+}
+.footer1 {
+  font-size: 30px;
+  color: white;
+  margin-left: 100px;
+}
+.footer2 {
+  font-size: 40px;
+  color: white;
+  margin-right: 100px;
+}
+.ico {
+  padding-left: 1000px;
+}

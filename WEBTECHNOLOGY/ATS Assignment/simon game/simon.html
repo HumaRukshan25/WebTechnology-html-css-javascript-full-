@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simon Game with Restart</title>
+  <link rel="stylesheet" href="simon.css">
+</head>
+<body>
+
+<!--for title and level to get-->
+  <h1 id="level-title">Simon Game</h1>
+
+  <button id="start-btn">▶️ Start Game</button>
+  <button id="restart-btn">🔁 Restart Game</button>
+
+  <div id="scoreboard">
+    🎯 Current Score: <span id="current-score">0</span> |
+    🏆 High Score: <span id="high-score">0</span>
+  </div>
+
+
+
+  <!--for color-->
+  <div id="game">
+    <div class="btn" id="green"></div>
+    <div class="btn" id="red"></div>
+    <div class="btn" id="yellow"></div>
+    <div class="btn" id="blue"></div>
+  </div>
+
+
+  <!--for sound -->
+  <audio id="sound-green" src="../audio/badge-coin-win-14675.mp3"></audio>
+  <audio id="sound-red" src="../audio/badge-coin-win-14675.mp3"></audio>
+  <audio id="sound-yellow" src="../audio/badge-coin-win-14675.mp3"></audio>
+  <audio id="sound-blue" src="../audio/badge-coin-win-14675.mp3"></audio>
+
+
+  <script src="simon.js"></script>
+
+</body>
+</html>

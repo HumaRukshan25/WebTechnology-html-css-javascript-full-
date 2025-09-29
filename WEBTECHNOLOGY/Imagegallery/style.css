@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  text-align: center;
+  font-size: 30px;
+  font-family: sans-serif;
+  font-weight: bold;
+  background: linear-gradient(orange, white);
+  padding: 10px 0px;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+}
+img {
+  /* by me border: solid 2px black;*/
+  height: 150px;
+  width: 250px;
+  /* done by  me  margin-top: 20px;*/
+}
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: space-evenly;
+  row-gap: 10px;
+}
+@media screen and (min-width: 501px) and (max-width: 700px) {
+  .container {
+    display: grid;
+    grid-template-columns: auto auto;
+  }
+}
+@media screen and(min-width:300px) and (max-width: 500px) {
+  .container {
+    display: grid;
+    grid-template-columns: auto;
+  }
+}

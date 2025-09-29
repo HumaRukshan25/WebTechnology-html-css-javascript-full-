@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:#f1f1f1;
+}
+h2{
+    font-size: 15px;
+}
+.header1{
+    text-align: center;
+    color: rgb(54, 123, 202);
+    height: 5vh;
+    padding: 10px 0px;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.headin{
+    display: flex;
+    justify-content: center;
+  padding: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+.container1{
+margin-left: 10vh;
+}
+.container{
+    border: solid 0px black;
+    height: 70vh;
+    width: 30%;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow:outset 2px 2px 3px 7px rgb(120, 113, 113);
+}
+.headin1{
+    display: flex;
+    justify-content: center;
+    color: rgb(54, 123, 202);
+    font-size: 7px;
+    font-weight: bold;
+  padding: 10px;
+    margin-top: 10px;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10vh;
+}
+
+form{
+    margin: 5px auto;
+    padding: 15px;
+}
+a{
+    text-decoration: none;
+    color: rgb(15, 18, 21);
+
+}
+input{
+    height: 5vh;
+    margin: 5px;
+    width: 50%;
+    opacity: 0.5;
+    border: none;
+    background-color: transparent;
+    border-bottom: solid 1px  rgb(54, 123, 202);;
+}
+button{
+    border-radius: 1px;
+    width: 50%;
+    height: 7vh;
+    border: none;
+    background-color: rgb(54, 123, 202);
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 10px;
+    border-radius: 2px;
+   
+}
+input,button{
+    display: block;
+    margin: auto;
+}
+.create{
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+    background-color: rgb(82, 206, 82);
+    border-radius: 2px;
+}
+
+.note{
+    margin-top: 10px;
+    margin-left: 15vh;
+}
+
+@media screen and (min-width:200px) and (max-width:400px){
+    body{
+        background-color:burlywood ;
+
+    }
+    input{
+        width:180px;
+    }
+    .container{
+        width:200px;
+        height:300px
+    }
+    .main{
+        display: block;
+    }
+    
+}
+
+@media screen and (min-width:401px) and (max-width:500px){
+    body{
+        background-color:rgb(208, 243, 243);
+    }
+    input{
+        width: 100px;
+    }
+    .container{
+        width:200px;
+        height:300px
+    }
+    .main{
+        display: flex;
+    }
+   
+}

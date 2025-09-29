@@ -1,0 +1,83 @@
+h1 {
+  text-align: center;
+}
+a {
+  border: solid 1px red;
+  display: block;
+  width: 200px;
+  margin: auto;
+  padding: 10px;
+  color: red;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+button {
+  display: block;
+  margin: 20px auto;
+  /* border:solid 1px red;
+    width: 200px;
+    padding: 10px;
+    color:red;
+    background-color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: sans-serif; */
+}
+.boxes {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  border: solid 1px black;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  margin: 10px;
+}
+.color1 {
+  background-color: red;
+}
+.color2 {
+  background-color: yellow;
+}
+.color3 {
+  background-color: green;
+}
+/*we can use  group property  to apply to 2 box  
+/for all box is used*/
+
+.container {
+  border: solid 1px blue;
+  background-color: cyan;
+  height: 200px;
+  width: 200px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box1 {
+  border: solid 1px black;
+  background-color: skyblue;
+  height: 200px;
+  width: 200px;
+  margin: 20px auto; /* to get in center*/
+  display: flex; /*block to inline*/
+  justify-content: center; /*horizontal*/
+  align-items: center; /*vertical*/
+}
+.circle {
+  border: solid 1px black;
+  background-color: orange;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  /* display: flex; */
+  box-shadow: 1px 1px 20px 10px yellow;
+  /* x-axis y-axis blur (size of the shadow) color */
+}

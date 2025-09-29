@@ -1,0 +1,32 @@
+*{margin: 0;
+padding: 0;}
+
+button{
+    color: blue;
+    display: block;
+    margin: 20px auto;
+    height: 6vh;
+    width: 100px;
+    background: transparent;
+    border: solid 1px blue;
+    font-weight: bold;
+    font-size: 10px;
+    cursor: pointer;
+  
+}
+
+.box{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+   
+
+}
+.box1{
+    border:solid 1px black ;
+    height: 100px;
+    width: 100px;
+  display: grid;
+  place-items: center;
+
+}

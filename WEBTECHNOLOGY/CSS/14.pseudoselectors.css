@@ -1,0 +1,138 @@
+button,a{
+    display: block;
+    margin: auto;
+    width: 30%;
+    height: 30px;
+    background: none;
+    border: solid 2px blue;
+    color: blue;
+    font-weight: bold;
+    
+}
+/*pseudo selectors are used to give extra style
+pseudo class : 
+pseudo element ::  */
+button:hover,a:hover{
+    background: blue;
+    color: white;
+    transition: all 3s;
+    transform: scale(0.9);
+}
+button:active,a:active{
+    background: green;
+    border: none;
+}
+a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: small;
+    margin-top: 20px;
+}
+
+.box{
+    border: solid 1px orange;
+    height: 150px;
+        width: 150px;
+        box-shadow: inset 2px 2px 10px  orange;
+        margin: 20px auto;
+        transition: all 3s;
+}
+.box:hover{
+    /*background-color: orange;*/
+    border-radius: 50%;
+    /*transition:all 3s; we can use here also*/
+    transform: scale(1.5);/*will transform (for zooming)the size of the box in particular size*/
+}
+
+input{
+    display: block;
+    margin: 10px auto;
+    height: 6vh;
+}
+
+/*Attribute Selectors affects particullar attribute*/
+input[type="text"]{
+    width: 30%;
+    /*background-color: lavender;*/
+    border-bottom: solid 1px black;
+    border: solid;
+    outline:dotted;
+}
+input[type="submit"]{
+    width: 20%;
+    /*background-color: aqua;*/
+}
+input[type="text"]:focus{
+    outline: none;
+    background: rgb(134, 182, 211);
+}
+
+input::placeholder{/*element selector*/
+    text-align: center;
+}
+
+
+p{
+    font-size: 20px;
+    text-align:justify;
+}
+p::first-line{
+    color:blue;
+    font-style: italic;
+}
+p::first-letter{
+    font-size: 50px;
+    font-weight: bold;
+    color: red;
+}
+p::selection{
+    /*selection is used to give the  selection effect for whole element*/
+    background-color: black;
+    color:chartreuse;
+}
+.text{/*to give hightlight to small area we use span tag in paragraph with class name text*/
+    background-color: yellow;
+    font-weight: bold;
+    color: blue;
+}
+
+ul{
+    list-style: none;
+}
+li::before{
+    content:"*";
+}
+li::after{
+    content: "😁🤡";
+}
+
+.container{
+    border: solid 1px black;
+    height: 200px;
+    width: 300px;
+
+    background: url('../HTML/images/bg-home.jpg') no-repeat center;
+    /*background:-image -repeat -position*/
+    background-size: cover;/*full image in the conatiner*/
+}
+.container:hover{
+    background-size: 150%;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    display: block;
+    margin: 100px auto;
+    transition: all 2s;
+}
+img:hover{
+    transform: scale(1.5);
+  /*transform: rotate(30deg);*/
+  /* transform: rotateX(90deg);*//* rotateY,rotateZ,rotateX*/
+  transform: rotate(12turn) scale(1.3);
+  /* rotate and zoom rotate(360deg) */
+}

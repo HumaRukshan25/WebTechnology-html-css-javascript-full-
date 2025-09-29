@@ -1,0 +1,18 @@
+table,th{
+    border: solid 2px;
+    height: 100px;
+    width: 500px;
+    padding: 10px;
+}
+th{
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+input{
+    border: none;
+    border-radius: 20%;
+    height: 100%;
+    width: 100%;
+}

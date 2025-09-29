@@ -1,0 +1,435 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header,
+.h1a,
+.h2a {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 20px;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
+.header1 {
+  background-color: white;
+}
+.header1,
+.h4 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: sticky;
+  top: 0px;
+  left: 0px;
+  margin-top: 10px;
+  font-size: 20px;
+}
+.slide {
+  background-image: url(./images/back.jfif);
+  height: 400px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+img:hover {
+  transform: scale(1.5);
+}
+
+.c11 {
+  color: white;
+  font-size: 25px;
+}
+.content {
+  padding-left: 650px;
+  padding-top: 40px;
+}
+input[type="button"] {
+  margin-top: 20px;
+  height: 50px;
+  width: 120px;
+  border-radius: 30px;
+  font-size: 20px;
+}
+.titl,
+.ima {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+.ima {
+  margin-top: 50px;
+}
+.titl {
+  font-size: 15px;
+}
+.imgg,
+.i11,
+.i22 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.imgg {
+  margin-left: 200px;
+  margin-right: 200px;
+  margin-top: 50px;
+}
+.i1,
+.i2 {
+  justify-content: space-between;
+  font-size: 10px;
+}
+
+.main {
+  font-size: 30px;
+  text-align: center;
+  margin-top: 50px;
+}
+.main1 {
+  background-image: url(./images/main.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-top: 50px;
+  padding-top: 220px;
+  padding-left: 550px;
+}
+
+.main2,
+.main3 {
+  font-size: 40px;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+.adver {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.days {
+  background-image: url(./images/realmedays.jfif);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  margin-left: 50px;
+  margin-right: 50px;
+
+  margin-top: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+
+.recome {
+  background-image: url(./images/main3.jfif);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-top: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.ad {
+  background-image: url(./images/3.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 420px;
+  width: 400px;
+}
+.ad1 {
+  background-image: url(./images/3.1.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 200px;
+  width: 400px;
+}
+.ad2 {
+  background-image: url(./images/3.2.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 200px;
+  width: 400px;
+}
+.ad,
+.ad1,
+.ad2 {
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+}
+.important {
+  display: flex;
+  justify-content: center;
+  background-color: white;
+}
+
+.cseries {
+  background-image: url(./images/cseries.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.impo3 {
+  background-image: url(./images/4.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo4 {
+  background-image: url(./images/4.0.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.impo5 {
+  background-image: url(./images/4.1.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo6 {
+  background-image: url(./images/4.2.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.numberseries {
+  background-image: url(./images/numberseries.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+
+.impo7 {
+  background-image: url(./images/4.3.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo8 {
+  background-image: url(./images/4.4.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.narzoseries {
+  background-image: url(./images/narzoseries.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.impo9 {
+  background-image: url(./images/4.6.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo10 {
+  background-image: url(./images/4.7.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.pseries {
+  background-image: url(./images/pseries.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.impo11 {
+  background-image: url(./images/4.8.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo12 {
+  background-image: url(./images/4.9.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.audio1 {
+  background-image: url(./images/audio.jfif);
+  height: 200px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+
+.impo13 {
+  background-image: url(./images/4.10.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.impo14 {
+  background-image: url(./images/4.11.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.realmeexchange {
+  background-image: url(./images/realmeexchange.jfif);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.realmecare {
+  background-image: url(./images/realmecare.jfif);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+.cover1 {
+  background-image: url(./images/cover.jfif);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-top: 10px;
+  padding-left: 360px;
+}
+
+.h12 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 40px;
+}
+
+.lastt {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.last11 {
+  background-image: url(./images/last1.jfif);
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 20px;
+  color: white;
+}
+.last22 {
+  background-image: url(./images/last2.jfif);
+  background-repeat: no-repeat;
+  color: white;
+  width: 700px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.foot,
+.footer {
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: rgb(251, 251, 251);
+
+  padding-left: 100px;
+}
+
+.f1,
+.f2,
+.f3,
+.f4,
+.f5 {
+  font-size: 20px;
+}
+.last {
+  font-size: 15px;
+  text-align: center;
+  padding-top: 20px;
+  background-color: rgb(249, 249, 249);
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer,
+.last,
+hr {
+  margin-left: 200px;
+  margin-right: 200px;
+}

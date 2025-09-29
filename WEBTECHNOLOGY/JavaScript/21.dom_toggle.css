@@ -1,0 +1,43 @@
+button{
+    display: block;
+    margin: auto;
+    width: 20%;
+    height: 8vh;
+    color: white;
+    font-weight: bold;
+    
+}
+.green{
+    border: solid 1px green;
+    font-weight: bold;
+    background: green;
+}
+.red{
+    border: solid 1px red;
+    background: red;
+}
+
+
+/* using on and off to change color  and text  to on and off and  off and on as per user entered */
+.on{
+    border: solid 1px green;
+    font-weight: bold;
+    background: green;
+}
+.off{
+    border: solid 1px red;
+    background: red;
+}
+
+
+/* to insert the data for the given tag by the user */
+input{
+    display: block;
+    margin: 10px auto;
+    width: 50%;
+    height: 6vh;
+}
+.b1{
+    color:purple;
+    background: pink;
+}

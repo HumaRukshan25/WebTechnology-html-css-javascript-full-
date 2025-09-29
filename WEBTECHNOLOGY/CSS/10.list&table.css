@@ -1,0 +1,38 @@
+ul {
+   /* list-style-type: lower-roman;
+    list-style-position:inside; */
+  /*list-style-image: url(../HTML/images/logo.png);
+    list-style-position: inside;*/
+list-style-image: radial-gradient(red, yellow, green);
+  /*linear-gradient/conic-gradient/radial-gradient*/
+  /* list-style-type: upper-alpha; */
+  
+}
+table,td,th {
+  border: solid 1px black;
+}
+table {
+  height: 200px;
+  width: 600;
+}
+/*th,td{
+    padding:100px;
+    */
+td {
+  text-align: center;
+  font-weight: bold;
+}
+
+input,button{
+    display: block;
+    margin: 10px auto;
+    height: 30px;
+}
+ 
+input{
+    width: 50%;
+}
+button{
+    width:20% ;
+
+}

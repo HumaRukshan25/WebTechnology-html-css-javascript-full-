@@ -1,0 +1,445 @@
+/* Reset some default styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  /* position: sticky;
+  top:0px; */
+}
+
+/* Logo styling */
+.logo a {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.logo .sublog {
+  color: #0d47a1; 
+}
+
+/* Navigation Menu */
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+
+
+.nav-menu div a:first-child {
+  text-decoration: none;
+  color: black;
+  /* color: #f44336;  */
+  font-weight: 500;
+}
+
+
+.nav-menu img {
+  height: 10px;
+  margin-left: 5px;
+  /* vertical-align: middle; */
+}
+
+/* Actions Section */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.actions img {
+  height: 24px;
+  cursor: pointer;
+  border-radius: 50%;
+  background-color: #f2f2f2;
+  padding: 8px;
+}
+
+.actions button {
+  background-color: #0d47a1;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+/* /section 1--------------------------------------------------------- */
+/* Section1 Container */
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 50px;
+  gap: 50px;
+}
+
+/* Left Side Text Content */
+.leftside {
+  flex: 1;
+}
+
+.leftside p {
+  color: #9e9e9e;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.leftside h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #0d1b2a;
+}
+
+.leftside h1 span {
+  color: #0d47a1;
+}
+
+/* Paragraph below heading */
+.leftside > div:nth-child(2) p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 20px 0;
+  max-width: 550px;
+}
+
+/* Buttons */
+.leftside button {
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.leftside button:first-child {
+  background-color: #0d47a1;
+  color: white;
+}
+
+.leftside button:last-child {
+  background-color: transparent;
+  border: 1.5px solid #0d47a1;
+  color: #0d47a1;
+}
+
+.leftside button:hover {
+  opacity: 0.9;
+}
+
+/* Right Side Image */
+.rightside {
+  flex: 1;
+  text-align: right;
+}
+
+
+
+.rightside img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: opacity 0.5s ease-in-out;
+}
+
+  
+
+/* section2 ---------------------------------------------------------------------------------- */
+
+
+/* Section 2 Wrapper */
+.section2 {
+  background-color: #f7f8fc;
+  padding: 60px 50px;
+}
+
+/* Top Content */
+.section2 .top-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.section2 .top-content .text-left p {
+  color: #9e9e9e;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.section2 .top-content .text-left h1 {
+  font-size: 42px;
+  font-weight: bold;
+  color: #0d1b2a;
+  line-height: 1.3;
+}
+
+.section2 .top-content .text-right p {
+  color: #4a4a4a;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+/* Feature Cards */
+.section2 .features {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.section2 .features .feature-box {
+  flex: 1;
+  min-width: 250px;
+  max-width: 320px;
+}
+
+.section2 .features .feature-box img {
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.section2 .features .feature-box h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #0d1b2a;
+}
+
+.section2 .features .feature-box p {
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 1.6;
+}
+
+
+/* Section 3 - Banner with Overlay */
+.section3 {
+  background-image: url('../images/banner2.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: white;
+  position: relative;
+}
+
+/* Optional semi-dark overlay */
+.section3::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.section3 .rightcontent {
+  z-index: 1;
+  max-width: 600px;
+}
+
+.section3 .rightcontent p:first-child {
+  font-size: 16px;
+  color: #c7c7c7;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.section3 .rightcontent h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 10px 0 20px;
+}
+
+.section3 .rightcontent p:last-of-type {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #dddddd;
+  margin-bottom: 40px;
+}
+
+/* Stats section */
+/* .section3 .rightcontent > div:last-child {
+  display: flex;
+  gap: 40px;
+}
+
+.section3 .rightcontent > div:last-child > div {
+  text-align: center;
+}
+
+.section3 .rightcontent > div:last-child > div > div:first-child {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 6px solid #ff4c4c;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 90px;
+  margin: 0 auto 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.section3 .rightcontent > div:last-child > div > div:last-child {
+  font-weight: bold;
+  color: white;
+} */
+
+
+
+/* for progress to get  i did below  circle */
+
+.stats {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  color: white;
+}
+
+.stats > div {
+  text-align: center;
+}
+
+.circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  position: relative;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+}
+
+.circle::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  padding: 6px;
+  background: conic-gradient(#ff4c4c var(--percent), rgba(255, 255, 255, 0.05) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent 70%, black 71%);
+  mask: radial-gradient(farthest-side, transparent 70%, black 71%);
+}
+
+
+/* footer ---------------------------------------------------------------------------------- */
+
+ .footer {
+  width: 100%;
+  background-color: #0f0f11;
+  color: #dcdcdc;
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 50px;
+}
+
+.footer table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.footer th {
+  text-align: left;
+  color: white;
+  font-size: 20px;
+}
+
+.footer th a {
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+.footer th a span {
+  color: #0044cc;
+}
+
+.footer p {
+  max-width: 300px;
+}
+
+.footer button {
+  background: #1a3c91;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.footer div img {
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  background: #f54029;
+  padding: 6px;
+  margin-right: 10px;
+  margin-top: 20px;
+}
+
+.footer-copy {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin: 0;
+  width: 100%;
+} 
+
+
+/* for extra effect like  for left side content  text typing cursor typing */
+.typing-container {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid white; /* blinking cursor */
+  animation: typing 4s steps(30, end), blink 0.7s step-end infinite;
+  font-family: 'Poppins', sans-serif;
+}
+
+.typing-text {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  line-height: 1.4;
+}
+
+/* Typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Blinking cursor */
+@keyframes blink {
+  50% { border-color: transparent; }
+}

@@ -1,0 +1,27 @@
+h1{
+    text-align:center;
+    color:cadetblue;
+}
+.hardcode{
+    color:red;
+    background-color:blue;
+}
+.hexa{
+    color:#c03737;
+    background-color: #050505;
+    /* background-color: #aaaaff; */
+    /* #rrggbb */
+   
+}
+.decimal{
+    color:rgb(245, 141, 36);
+    background-color: rgb(2,255,255)
+}
+.hardcode,.decimal{
+    text-align: center;
+    /* background-color: aqua; */
+}
+body{
+    color: chartreuse;
+
+}

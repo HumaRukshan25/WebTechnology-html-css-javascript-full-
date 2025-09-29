@@ -1,0 +1,86 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    border: solid 2px darkgreen;
+  height: 10vh;
+  width: 100%;
+  text-align: center;
+  font-size:30px;
+  font-weight: bold;
+  background-image: linear-gradient(darkorange,white,darkgreen);
+  padding-top:40px;
+  color: blue;
+}
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box{
+    border:solid 1px black;
+    height: 500px;
+    width:800px;
+    margin-top:5vh;
+    background-image: linear-gradient(darkorange,white,darkgreen);
+   
+   
+}
+.circle{
+    border: solid 1px blue;
+    height: 150px;
+    width:150px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top:150px;
+    background-image:conic-gradient(blue,rgba(0, 0, 255, 0.382),blue,rgba(0, 0, 255, 0.321),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344),blue,rgba(0, 0, 255, 0.344));
+    
+}
+
+.header1{
+    border: solid 1px black;
+    height: 10vh;
+    width:100%;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+    padding-top: 40px;
+    margin-top: 30px;
+    background-image: linear-gradient(yellow 50%,red 50%);
+}
+
+.container1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box1{
+    border: solid 1px black;
+    height: 500px;
+    width:800px;
+    background-image: linear-gradient(yellow 50%,red 50%);
+    margin-top:5vh;
+    
+
+
+}
+img{
+    margin-right:400px;
+    margin-top:40px;
+}
+
+
+.header2{
+    border: solid 1px black;
+    height: 10vh;
+    width: 100%;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 40px;
+    background-image: linear-gradient(yellow,yellow);
+}

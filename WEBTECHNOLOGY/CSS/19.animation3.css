@@ -1,0 +1,114 @@
+/*.container1{
+    border: solid 1px black;
+    height: 150px;
+    width: 150px;
+    background-color: aqua;
+
+    animation: runs 5s infinite;
+}
+@keyframes runs {
+    0%{
+        position: relative;
+        top: 0px;
+        left: 0px;
+        height: 150px;
+        width: 150px;
+    }
+    25%{
+        position: relative;
+        top: 0px;
+        left: 500px;
+        height: 150px;
+        width: 200px;
+        border-radius: 0%;
+        background-color: blue;
+    }
+    50%{
+        position: relative;
+        top:300px;
+        left: 500px;
+        height: 150px;
+        width: 200px;
+        border-radius: 50%;
+        background-color: blueviolet;
+
+    }
+    75%{
+        position: relative;
+        top: 300px;
+        left: 0px;
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        background-color: brown;
+    }
+    100%{
+        position: relative;
+        top: 0px;
+        left: 0px;
+        height: 150px;
+        width: 150px;
+        background-color: chartreuse;
+    }
+}
+*/
+.container2 {
+  border: none;
+  background-color: black;
+  height: 400px;
+  width: 400px;
+  position: relative;
+}
+.con {
+  border: none;
+  position:absolute;
+  top: 0px;
+  left: 0px;
+  height: 100px;
+  width: 100px;
+  animation: run1 8s infinite;
+}
+
+.c1 {
+  background-color: red;
+  animation-delay: 6s;
+}
+.c2 {
+  background-color: blue;
+  animation-delay: 4s;
+}
+.c3 {
+  background-color: green;
+  animation-delay: 2s;
+}
+.c4 {
+  background-color: chartreuse;
+ 
+}
+@keyframes run1 {
+  0% {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+  25% {
+    position: absolute;
+    top: 0px;
+    left: 300px;
+  }
+  50% {
+    position: absolute;
+    top: 300px;
+    left: 300px;
+  }
+  75% {
+    position: absolute;
+    top: 300px;
+    left: 0px;
+  }
+  100% {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+}

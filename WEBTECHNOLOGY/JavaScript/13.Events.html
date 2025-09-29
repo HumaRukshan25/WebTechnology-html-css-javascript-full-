@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      button {
+        color: white;
+        font-size: 5px;
+        background-color: blue;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo on Events</h1>
+
+    <button onclick="console.log('hai');">click here</button> <br >
+    <br >
+    <h1>example</h1>
+    <button onclick="fun()">click here</button> <br >
+
+    <h1>printName</h1>
+    <button onclick="printName()">click here</button>
+
+    <h1>example</h1>
+    <button onclick="singleClick()">single click</button> <br><br>
+    <button ondblclick="doubleClick()"> double click</button> <br><br>
+    <button onclick="singleClick()" ondblclick="doubleClick()">Click</button>
+
+    <h1>Keyboard events</h1>
+    <h4>onkeydown</h4>
+    <input type="text" placeholder="enter something" onkeydown="key1()">
+    <h4>onkeypress</h4>
+    <input type="text" placeholder="enter something" onkeypress="key2()">
+    <h4>onkeyup</h4>
+    <input type="text" placeholder="enter something" onkeyup="key3()">
+
+    <h1>Mouse Events</h1>
+    <img src="./images/back.jpg" onmouseover="mouse1()">
+
+    <h1>Form submit event</h1>
+
+    <form onsubmit="printName(event)">
+      <input type="text" placeholder="enter first name">
+      <input type="text" placeholder="enter last name">
+      <input type="date" placeholder="enter dob">
+      
+      <input type="submit" >
+      
+    </form>
+
+    <script src="./13.Events.js"></script>
+  </body>
+</html>

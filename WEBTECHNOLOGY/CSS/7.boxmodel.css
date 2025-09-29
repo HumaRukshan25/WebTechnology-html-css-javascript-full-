@@ -1,0 +1,64 @@
+.box{
+    border:solid 2px blue;
+    height:150px;
+    width:250px;
+    background-color: brown;
+
+    margin-left:300px;
+    margin-top: 100px;
+    margin-right: 100px;
+    margin-bottom: 200px;
+}
+.box1{
+    border:solid 1px green;
+    height:150px;
+    width:200px;
+    background-color: aquamarine;
+    /*  1 value : all sides ex: margin:100px;
+    2 value: ( T & B)(L & R)
+    3 value: TOP (L & R) BOTTOM
+    4 value: T R B L*/
+    margin:50px 200px 75px 100px;
+}
+.box2{
+    border:solid 1px red;
+    height:200px;
+    width:100px;
+    background-color: blueviolet;
+    margin:auto;/* works for only block level elements*/
+}
+b{
+    background-color: chocolate;
+    display:block;
+    /*display  is used to covert inline levell element to blocklevel element*/
+    text-align:center;
+}
+img{
+    height:100px;
+    width:200px;
+    display:block;
+    margin:20px auto;
+}
+
+h2{
+    text-align: center;
+}
+.box3{
+    border:solid 1px black;
+    height:150px;
+    width:150px;
+    background-color: burlywood;
+    margin:auto;
+    font-size:30px;
+    padding-top:20px;
+    padding-left: 30px;
+}
+.box4{
+    border:solid 1px black;
+    height:50px;
+    width:50px;
+    background-color: blue;
+    margin:auto;
+    font-size:20px;
+    padding: 200px 100px 50px 100px;
+}

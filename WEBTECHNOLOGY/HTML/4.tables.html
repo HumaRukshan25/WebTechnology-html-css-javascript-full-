@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    
+  </head>
+  <body>
+    <h2 align="center">Creation of tables</h2>
+    <table border="3" height="150" width="500" align="center">
+      <tr>
+        <th>row1 col1</th>
+        <th>row1 col2</th>
+        <th>row1 col3</th>
+      </tr>
+      <tr>
+        <th>row2 col1</th>
+        <th>row2 col2</th>
+        <th>row2 col3</th>
+      </tr>
+      <tr>
+        <th>row3 col2</th>
+        <th>row3 col1</th>
+        <th>row3 col3</th>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table
+      border="3"
+      height="150"
+      width="300"
+      align="center"
+      cellpadding="20"
+      cellspacing="10"
+    >
+      <tr>
+        <th>slno</th>
+        <th>firstname</th>
+        <th>lastname</th>
+        <th>phno</th>
+      </tr>
+      <tr>
+        <th>1</th>
+        <td>huma</td>
+        <td>rukshan</td>
+        <td>7406140228</td>
+      </tr>
+      <tr>
+        <th>2</th>
+        <td>priya</td>
+        <td>k</td>
+        <td>37839890</td>
+      </tr>
+      <tr>
+        <th>3</th>
+        <td>raj</td>
+        <td>pl</td>
+        <td>8398924</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table border="5" height="200" width="400" align="center">
+      <tr>
+        <th>c1</th>
+        <th>c2</th>
+        <th>c3</th>
+      </tr>
+      <tr>
+        <th rowspan="2">r1 c1</th>
+        <th>r1 c2</th>
+        <th>r1 c3</th>
+      </tr>
+      <tr>
+        <th>r2 c2</th>
+        <th>r2 c3</th>
+      </tr>
+      <tr>
+        <th colspan="3">r3 c1</th>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table
+      border="5"
+      height="200"
+      width="400"
+      align="center"
+      style="border-collapse: collapse" 
+   
+        
+    >
+      <tr>
+        <th rowspan="2">heading</th>
+        <th>students</th>
+        <th colspan="3">details</th>
+      </tr>
+      <tr>
+        <th>id</th>
+        <th>name</th>
+        <th>department</th>
+        <th>rollno</th>
+      </tr>
+      <tr>
+        <th rowspan="4">student list</th>
+        <td>1</td>
+        <td>victor</td>
+        <td>computer science</td>
+        <td>12345</td>
+      </tr>
+     
+      <tr>
+        <td>2</td>
+        <td>victor</td>
+        <td>computer science</td>
+        <td>12345</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>victor</td>
+        <td>computer science</td>
+        <td>12345</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>victor</td>
+        <td>computer science</td>
+        <td>12345</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table border="2" height="200" width="400" align="center">
+      <tr>
+        <th rowspan="2"></th>
+        <th colspan="2">average</th>
+        <th rowspan="2">red eyes</th>
+      </tr>
+      <tr>
+        <th>height</th>
+        <th>weight</th>
+      </tr>
+      <tr>
+        <th>males</th>
+        <td>1.9</td>
+        <td>0.003</td>
+        <td>40%</td>
+      </tr>
+      <tr>
+        <th>females</th>
+        <td>1.7</td>
+        <td>0.002</td>
+        <td>43%</td>
+      </tr>
+    </table>
+
+    <hr />
+    <table border="5">
+      <tr>
+        <th>level 1</th>
+        <th>level 2</th>
+        <th>level 3</th>
+        <th>level 4</th>
+        <th>level 5</th>
+      </tr>
+      <tr>
+        <td rowspan="6">system</td>
+        <td rowspan="6">system apps</td>
+        <td rowspan="3">system env</td>
+        <td>app test</td>
+        <td>foo</td>
+      </tr>
+      <tr>
+        <td>app memory</td>
+        <td>foo</td>
+      </tr>
+      <tr>
+        <td>app test</td>
+        <td>bar</td>
+      </tr>
+      <tr>
+        <td>systemenv2</td>
+        <td>apptest</td>
+        <td>bar</td>
+      </tr>
+      <tr>
+        <td rowspan="2">memory test</td>
+        <td>memory function</td>
+        <td>foo</td>
+      </tr>
+      <tr>
+        <td>apes test</td>
+        <td>foo</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table
+      border="5"
+      height="200"
+      width="400"
+      align="center"
+      style="border-collapse: collapse"
+    >
+      <tr>
+        <td colspan="3">1</td>
+        <td>2</td>
+        <td rowspan="3">3</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td rowspan="2">5</td>
+        <td>7</td>
+        <td>6</td>
+      </tr>
+      <tr>
+        <td rowspan="2">9</td>
+        <td>11</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td colspan="3">14</td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>17</td>
+        <td>18</td>
+        <td colspan="4">19</td>
+      </tr>
+    </table>
+
+    <hr />
+    <!--
+    <table border="5" height="200" width="400" align="center">
+      <tr>
+        <td rowspan="3">table 1</td>
+        <td rowspan="2">table 1
+          <table border="5">
+            <tr><th>table2</th>
+            <th>table2</th></tr>
+          </tr>
+          <tr>
+          <td >table 2</td>
+          <td>table 2</td>
+        </tr>
+
+          </table>
+        </td>
+     
+   
+    <tr>
+      <td>table 1</td>
+      <td  colspan="2">table 1</td>
+    </tr>
+
+
+    </table>-->
+
+    <table
+      border="1"
+      height="200"
+      width="400"
+      align="center"
+      style="border-collapse: collapse"
+    >
+      <tr>
+        <th>table heading</th>
+        <th>table heading</th>
+        <th>table heading</th>
+      </tr>
+      <tr>
+        <td>table data</td>
+        <td>table data</td>
+        <td>table data</td>
+      </tr>
+      <tr>
+        <td>table data</td>
+        <td>
+          table data
+          <table border="1" style="border-collapse: collapse">
+            <tr>
+              <th>table heading</th>
+              <th>table heading</th>
+              <th>table heading</th>
+            </tr>
+
+            <tr>
+              <td>table data</td>
+              <td>table data</td>
+              <td>table data</td>
+            </tr>
+
+            <tr>
+              <td>table data</td>
+              <td>table data</td>
+              <td>table data</td>
+            </tr>
+
+            <tr>
+              <td>table data</td>
+              <td>table data</td>
+              <td>table data</td>
+            </tr>
+          </table>
+        </td>
+        <td>table data</td>
+      </tr>
+      <tr>
+        <td>table data</td>
+        <td>table data</td>
+        <td>table data</td>
+      </tr>
+    </table>
+
+    <hr />
+    
+    <table border="5" align="center" >
+      <tr>
+        <td>
+       
+          <table border="1">
+            <tr>
+              <th colspan="2">nested table 2</th>
+            </tr>
+            <tr>
+              <td>column 1</td>
+              <td>column 2</td>
+            </tr>
+
+            <tr>
+              <td>our first table</td>
+              <td>nested within</td>
+            </tr>
+          </table>
+        </td>
+
+        <td>
+          <table border="1">
+            <tr>
+              <th>nested table 2</th>
+            </tr>
+            <tr>
+              <td>
+                <ul>
+                  <li>list object 1</li>
+                  <li>list object 2</li>
+                  <li>list object 3</li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+         
+          <table border="1">
+            <tr><th colspan="2">nested table 3</th></tr>
+            <tr>
+              
+              <td><a href="https://www.facebook.com">nested table</a></td>
+              <td>demo continued</td>
+            </tr>
+          </table></td>
+        
+        <td>
+          <table border="1">
+            <tr>
+              <th>nested table 4</th>
+            </tr>
+            <tr>
+              <td>
+                <img src="./images/walking-1.gif" height="20" width="80" alt="">
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      </table>
+    </tr>
+    </table>
+  
+    
+    
+
+  </body>
+</html>

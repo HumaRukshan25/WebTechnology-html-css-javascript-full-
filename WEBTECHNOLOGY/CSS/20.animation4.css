@@ -1,0 +1,76 @@
+.container {
+  border: solid 1px black;
+  height: 400px;
+  width: 400px;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+.box1 {
+  position: absolute;
+  border: solid 1px;
+  height: 150px;
+  width: 150px;
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: run 8s 1;
+  left: 0px;
+  top: 0px;
+}
+.box2 {
+  position: absolute;
+  border: none;
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: run 8s 1;
+  animation-delay: 9s;
+ 
+}
+.box3 {
+  position: absolute;
+  border: none;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: blueviolet;
+
+  animation: run 8s 1;
+
+  animation-delay: 20s;
+}
+
+@keyframes run {
+  0% {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+  25% {
+    position: absolute;
+    top: 0px;
+    left: 250px;
+  }
+  50% {
+    position: absolute;
+    top: 250px;
+    left: 250px;
+  }
+  75% {
+    position: absolute;
+    top: 250px;
+    left: 0px;
+  }
+  100% {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+}

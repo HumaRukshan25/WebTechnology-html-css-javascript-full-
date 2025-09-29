@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  border: solid 1px rgb(115, 10, 111);
+  height: 40vh;
+  width: 70vh;
+  margin: 5vh auto;
+  border-radius: 10px;
+  background: linear-gradient(
+    to left,
+    rgb(216, 134, 219) 50%,
+    white,
+    rgb(159, 159, 231)
+  );
+  cursor: pointer;
+}
+
+form {
+  margin-left: 20vh;
+  margin-top: 5vh;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="submit"] {
+  width: 30vh;
+  height: 7vh;
+  margin: 3px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+input::placeholder {
+  text-align: center;
+  color: rgb(113, 52, 72);
+  font-weight: bold;
+  font-size: 9px;
+}
+input[type="submit"] {
+  color: black;
+  font-weight: bold;
+  font-size: 9px;
+  background: linear-gradient(
+    to left,
+    rgb(216, 134, 219) 40%,
+    white,
+    rgb(159, 159, 231),
+    rgb(216, 134, 219)
+  );
+}
+
+thead {
+  border: solid 3px red;
+}
+table {
+  margin: 10vh auto;
+}
